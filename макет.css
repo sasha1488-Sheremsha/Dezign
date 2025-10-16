@@ -1,0 +1,24 @@
+body {
+    background-color: aquamarine;
+}
+header div {     
+    background-color: #E49E2D;
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+
+}
+h1 {
+    background-color: lightgreen;
+    font-weight: 100;
+    font-family: "Rubik Spray Paint", system-ui;;
+    border: 5px dashed lightblue;
+}
+nav a {
+    background-color: aquamarine;
+    border: 3px dashed darkblue;
+}
+footer {
+    background-color: greenyellow;
+    border: 5px dashed blueviolet;
+}
